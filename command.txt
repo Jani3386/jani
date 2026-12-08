@@ -1,0 +1,15 @@
+Command	Use
+docker --version	Docker version
+docker images	Images list
+docker ps	Running containers
+docker ps -a	All containers
+docker build -t name .	Image build
+docker run -d -p 5050:5050 name	Container run
+docker stop container_name	Stop container
+docker start container_name	Start container
+docker rm container_name	Remove container
+docker rmi image_name	Remove image
+docker login	Docker Hub login
+docker push username/image:tag	Push image
+docker pull username/image:tag	Pull image
+docker logs container_name	Container logs
